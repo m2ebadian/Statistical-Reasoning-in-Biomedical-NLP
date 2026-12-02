@@ -1,0 +1,17 @@
+model,method,condition,accuracy,correct,total
+DeBERTa,original,complete,0.6384180790960452,113,177
+DeBERTa,original,mismatched,0.6949152542372882,41,59
+DeBERTa,original,noisy,0.4745762711864407,28,59
+DeBERTa,original,reduced,0.9830508474576272,58,59
+DeBERTa,sen_v2,complete,0.7966101694915254,141,177
+DeBERTa,sen_v2,mismatched,0.6101694915254238,36,59
+DeBERTa,sen_v2,noisy,0.9152542372881356,54,59
+DeBERTa,sen_v2,reduced,0.9830508474576272,58,59
+PubMedBERT,original,complete,0.7796610169491526,138,177
+PubMedBERT,original,mismatched,0.3898305084745763,23,59
+PubMedBERT,original,noisy,0.9322033898305084,55,59
+PubMedBERT,original,reduced,0.0847457627118644,5,59
+PubMedBERT,sen_v2,complete,0.7966101694915254,141,177
+PubMedBERT,sen_v2,mismatched,0.3898305084745763,23,59
+PubMedBERT,sen_v2,noisy,0.9152542372881356,54,59
+PubMedBERT,sen_v2,reduced,0.0847457627118644,5,59

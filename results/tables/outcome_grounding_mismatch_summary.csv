@@ -1,0 +1,7 @@
+model,method,contradiction,entailment,neutral
+DeBERTa,original,44,11,45
+DeBERTa,sen_v4,41,11,48
+PubMedBERT,original,0,0,100
+PubMedBERT,sen_v4,21,2,77
+Rule-based,grounded_rule,0,0,100
+Rule-based,statistical_rule,50,50,0

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env
+.env.*
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Downloaded datasets
+data/raw/ori_pqal.json
+data/raw/scifact/*.jsonl
+
+# Model caches
+.cache/
+huggingface/

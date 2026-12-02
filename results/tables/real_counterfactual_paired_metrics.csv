@@ -1,0 +1,5 @@
+model,method,pair_accuracy,prediction_flip_rate,all_four_correct
+DeBERTa,original,0.08,0.22,0.0
+DeBERTa,sen_v4,0.98,1.0,0.96
+PubMedBERT,original,0.16,0.24,0.0
+PubMedBERT,sen_v4,1.0,1.0,1.0

@@ -1,0 +1,13 @@
+model,method,grounding_condition,accuracy,correct,total
+DeBERTa,original,matched,0.41,41,100
+DeBERTa,original,mismatched,0.45,45,100
+DeBERTa,sen_v4,matched,0.99,99,100
+DeBERTa,sen_v4,mismatched,0.48,48,100
+PubMedBERT,original,matched,0.54,54,100
+PubMedBERT,original,mismatched,1.0,100,100
+PubMedBERT,sen_v4,matched,1.0,100,100
+PubMedBERT,sen_v4,mismatched,0.77,77,100
+Rule-based,grounded_rule,matched,1.0,100,100
+Rule-based,grounded_rule,mismatched,1.0,100,100
+Rule-based,statistical_rule,matched,1.0,100,100
+Rule-based,statistical_rule,mismatched,0.0,0,100

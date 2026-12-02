@@ -1,0 +1,9 @@
+model,method,evidence_condition,accuracy
+DeBERTa,original,counterfactual,0.26
+DeBERTa,original,original,0.56
+DeBERTa,sen_v4,counterfactual,1.0
+DeBERTa,sen_v4,original,0.98
+PubMedBERT,original,counterfactual,0.46
+PubMedBERT,original,original,0.62
+PubMedBERT,sen_v4,counterfactual,1.0
+PubMedBERT,sen_v4,original,1.0

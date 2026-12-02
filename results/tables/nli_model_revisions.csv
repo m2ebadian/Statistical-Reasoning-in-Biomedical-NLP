@@ -1,0 +1,3 @@
+model,checkpoint,revision
+DeBERTa,cross-encoder/nli-deberta-v3-small,fa2804872c3b4bd748f38c0185cc85775361e735
+PubMedBERT,pritamdeka/PubMedBERT-MNLI-MedNLI,f1b6ce2e0d49f295b4cbcdc56c01b5fab6d068ab

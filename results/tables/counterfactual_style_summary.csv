@@ -1,0 +1,17 @@
+model,method,claim_style,accuracy
+DeBERTa,generic,direct,0.4166666666666667
+DeBERTa,generic,paraphrased,0.1527777777777778
+DeBERTa,original,direct,0.5347222222222222
+DeBERTa,original,paraphrased,0.2222222222222222
+DeBERTa,repetition,direct,0.4652777777777778
+DeBERTa,repetition,paraphrased,0.2847222222222222
+DeBERTa,sen_v2,direct,0.9236111111111112
+DeBERTa,sen_v2,paraphrased,0.375
+PubMedBERT,generic,direct,0.7847222222222222
+PubMedBERT,generic,paraphrased,0.6527777777777778
+PubMedBERT,original,direct,0.7777777777777778
+PubMedBERT,original,paraphrased,0.6319444444444444
+PubMedBERT,repetition,direct,0.7638888888888888
+PubMedBERT,repetition,paraphrased,0.6805555555555556
+PubMedBERT,sen_v2,direct,1.0
+PubMedBERT,sen_v2,paraphrased,0.7638888888888888

@@ -1,0 +1,5 @@
+model,method,maximum_tokens,mean_tokens,examples_over_512
+DeBERTa,original,289,77.954802259887,0
+DeBERTa,sen_v2,375,95.14689265536722,0
+PubMedBERT,original,276,77.02542372881356,0
+PubMedBERT,sen_v2,356,93.19209039548022,0

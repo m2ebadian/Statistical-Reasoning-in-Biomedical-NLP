@@ -1,0 +1,15 @@
+model,method,false_support_rate
+DeBERTa,automatic_ccsen,0.20270270270270271
+DeBERTa,global_sen,0.2972972972972973
+DeBERTa,oracle_distractor_sen,0.35135135135135137
+DeBERTa,oracle_target_sen,0.17567567567567569
+DeBERTa,original,0.21621621621621623
+DeBERTa,retrieval_only,0.21621621621621623
+DeBERTa,retrieval_sen,0.13513513513513514
+PubMedBERT,automatic_ccsen,0.08108108108108109
+PubMedBERT,global_sen,0.0945945945945946
+PubMedBERT,oracle_distractor_sen,0.3108108108108108
+PubMedBERT,oracle_target_sen,0.04054054054054054
+PubMedBERT,original,0.2972972972972973
+PubMedBERT,retrieval_only,0.14864864864864866
+PubMedBERT,retrieval_sen,0.06756756756756757

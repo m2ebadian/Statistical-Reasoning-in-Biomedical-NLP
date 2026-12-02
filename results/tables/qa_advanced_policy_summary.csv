@@ -1,0 +1,5 @@
+model,threshold,accepted,deferred,coverage,selective_accuracy,accepted_maybe,incorrect_accepted_maybe
+sen_v4,0.35245319389097607,150,150,0.5,0.6466666666666666,12,12
+sen_v4_evidence,0.46458213727579395,150,150,0.5,0.62,10,8
+word_baseline,0.3518549096204612,150,150,0.5,0.56,13,13
+word_evidence,0.46399144176105334,150,150,0.5,0.6066666666666667,10,8

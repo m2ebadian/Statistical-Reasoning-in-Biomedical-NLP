@@ -1,0 +1,31 @@
+original,expected,actual,passed
+p = 0.003,p = 0.003 [statistically significant at alpha=0.05],p = 0.003 [statistically significant at alpha=0.05],True
+p = 0.24,p = 0.24 [not statistically significant at alpha=0.05],p = 0.24 [not statistically significant at alpha=0.05],True
+p = 0.05,p = 0.05 [not statistically significant at alpha=0.05],p = 0.05 [not statistically significant at alpha=0.05],True
+p < 0.05,p < 0.05 [statistically significant at alpha=0.05],p < 0.05 [statistically significant at alpha=0.05],True
+p ≤ 0.05,p ≤ 0.05 [significance cannot be determined],p ≤ 0.05 [significance cannot be determined],True
+p < 0.10,p < 0.10 [significance cannot be determined],p < 0.10 [significance cannot be determined],True
+p > 0.05,p > 0.05 [not statistically significant at alpha=0.05],p > 0.05 [not statistically significant at alpha=0.05],True
+p >= 0.05,p >= 0.05 [not statistically significant at alpha=0.05],p >= 0.05 [not statistically significant at alpha=0.05],True
+p = 2.5e-4,p = 2.5e-4 [statistically significant at alpha=0.05],p = 2.5e-4 [statistically significant at alpha=0.05],True
+p = 2.5 × 10^-4,p = 2.5 × 10^-4 [statistically significant at alpha=0.05],p = 2.5 × 10^-4 [statistically significant at alpha=0.05],True
+p = 2.5 × 10⁻⁴,p = 2.5 × 10⁻⁴ [statistically significant at alpha=0.05],p = 2.5 × 10⁻⁴ [statistically significant at alpha=0.05],True
+p = 2.5 x 10−4,p = 2.5 x 10−4 [statistically significant at alpha=0.05],p = 2.5 x 10−4 [statistically significant at alpha=0.05],True
+r = 0.65,r = 0.65 [positive correlation],r = 0.65 [positive correlation],True
+r = -0.42,r = -0.42 [negative correlation],r = -0.42 [negative correlation],True
+r = −0.42,r = −0.42 [negative correlation],r = −0.42 [negative correlation],True
+r = 0,r = 0 [zero correlation coefficient],r = 0 [zero correlation coefficient],True
+r = -.35,r = -.35 [negative correlation],r = -.35 [negative correlation],True
+OR = 2.4,OR = 2.4 [higher estimated relative odds],OR = 2.4 [higher estimated relative odds],True
+OR = 0.8,OR = 0.8 [lower estimated relative odds],OR = 0.8 [lower estimated relative odds],True
+OR = 1.0,OR = 1.0 [equal estimated odds],OR = 1.0 [equal estimated odds],True
+RR = 0.75,RR = 0.75 [lower estimated relative risk],RR = 0.75 [lower estimated relative risk],True
+HR = 1.5,HR = 1.5 [higher estimated relative hazard],HR = 1.5 [higher estimated relative hazard],True
+odds ratio (OR) 2.4,odds ratio (OR) 2.4 [higher estimated relative odds],odds ratio (OR) 2.4 [higher estimated relative odds],True
+p = -0.1,p = -0.1,p = -0.1,True
+p = 1.2,p = 1.2,p = 1.2,True
+r = 1.25,r = 1.25,r = 1.25,True
+OR = -2.0,OR = -2.0,OR = -2.0,True
+"p = 0,003","p = 0,003","p = 0,003",True
+p = 0.003%,p = 0.003%,p = 0.003%,True
+short stay or 23-hour ward,short stay or 23-hour ward,short stay or 23-hour ward,True

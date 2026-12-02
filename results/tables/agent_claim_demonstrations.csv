@@ -1,0 +1,9 @@
+pmid,claim,expected,prediction,support_score,decision
+25940336,OITE scores were positively correlated with the number of clinical honors.,entailment,entailment,0.9941627383232117,accept_support
+25940336,OITE scores were negatively correlated with the number of clinical honors.,contradiction,contradiction,0.001621788484044373,defer
+15053041,The reported correlation coefficient between deltaCi and deltaHR was positive.,entailment,contradiction,0.04164068400859833,defer
+15053041,The reported correlation coefficient between deltaCi and deltaHR was negative.,contradiction,entailment,0.74262934923172,accept_support
+15787677,"In the at-risk group, absolute maximal oxygen uptake was positively correlated with maximum hyperaemia.",entailment,entailment,0.998600423336029,accept_support
+15787677,"In the at-risk group, absolute maximal oxygen uptake was negatively correlated with maximum hyperaemia.",contradiction,contradiction,0.0005228733643889427,defer
+17259061,Parental restriction of R-rated movie viewing was negatively correlated with smoking susceptibility.,entailment,entailment,0.9995773434638977,accept_support
+17259061,Parental restriction of R-rated movie viewing was positively correlated with smoking susceptibility.,contradiction,contradiction,0.0005899565294384956,defer

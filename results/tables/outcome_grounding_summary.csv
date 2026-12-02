@@ -1,0 +1,7 @@
+model,method,accuracy,correct,total
+DeBERTa,original,0.43,86,200
+DeBERTa,sen_v4,0.735,147,200
+PubMedBERT,original,0.77,154,200
+PubMedBERT,sen_v4,0.885,177,200
+Rule-based,grounded_rule,1.0,200,200
+Rule-based,statistical_rule,0.5,100,200

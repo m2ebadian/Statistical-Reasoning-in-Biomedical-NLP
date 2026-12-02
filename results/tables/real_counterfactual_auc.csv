@@ -1,0 +1,5 @@
+model,method,auroc
+DeBERTa,original,0.5108
+DeBERTa,sen_v4,1.0
+PubMedBERT,original,0.6275999999999999
+PubMedBERT,sen_v4,1.0

@@ -1,0 +1,7 @@
+model,baseline,comparison,prediction_changes,correct_to_incorrect,incorrect_to_correct,accuracy_difference
+DeBERTa,original,sen_v2,4,1,2,0.00129366106080207
+DeBERTa,original,sen_v4,4,1,2,0.00129366106080207
+DeBERTa,sen_v2,sen_v4,0,0,0,0.0
+PubMedBERT,original,sen_v2,6,3,2,-0.00129366106080207
+PubMedBERT,original,sen_v4,6,3,2,-0.00129366106080207
+PubMedBERT,sen_v2,sen_v4,0,0,0,0.0

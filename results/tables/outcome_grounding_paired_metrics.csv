@@ -1,0 +1,7 @@
+model,method,pair_accuracy
+DeBERTa,original,0.08
+DeBERTa,sen_v4,0.98
+PubMedBERT,original,0.16
+PubMedBERT,sen_v4,1.0
+Rule-based,grounded_rule,1.0
+Rule-based,statistical_rule,1.0

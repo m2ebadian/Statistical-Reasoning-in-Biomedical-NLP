@@ -1,0 +1,7 @@
+test,decision,reason,passed
+empty_claim,defer,Missing claim or evidence,True
+missing_evidence,defer,Missing claim or evidence,True
+ambiguous_selection,defer,Evidence selection unresolved,True
+excessive_context,defer,Evidence exceeds token limit,True
+empty_question,defer,Missing question or evidence,True
+qa_missing_evidence,defer,Missing question or evidence,True

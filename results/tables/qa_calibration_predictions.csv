@@ -1,0 +1,61 @@
+pmid,question,label,majority,question_only,full_abstract,retrieved_evidence,tfidf,bm25,results_tfidf,results_bm25,results_only
+10473855,Is delayed gastric emptying following pancreaticoduodenectomy related to pylorus preservation?,no,yes,no,yes,yes,yes,yes,yes,yes,yes
+28011794,Can Ambu self-inflating bag and Neopuff infant resuscitator provide adequate and safe manual inflations for infants up to 10 kg weight?,maybe,yes,yes,yes,yes,yes,yes,yes,yes,yes
+19237087,Are many colorectal cancers due to missed adenomas?,no,yes,yes,no,yes,yes,yes,yes,yes,no
+14655021,Juvenile ankylosing spondylitis--is it the same disease as adult ankylosing spondylitis?,no,yes,yes,no,no,no,no,no,no,yes
+26044262,Are income-related differences in active travel associated with physical environmental characteristics?,no,yes,yes,no,yes,yes,yes,yes,yes,yes
+24336869,Can routinely collected ambulance data about assaults contribute to reduction in community violence?,maybe,yes,yes,yes,yes,yes,yes,yes,yes,yes
+18616781,Is there a relationship between homocysteine and vitiligo?,yes,yes,yes,yes,yes,yes,no,yes,yes,yes
+27338535,Do risk calculators accurately predict surgical site occurrences?,no,yes,yes,yes,yes,yes,yes,yes,yes,yes
+16769333,Preoperative tracheobronchoscopy in newborns with esophageal atresia: does it matter?,yes,yes,yes,no,yes,yes,yes,yes,yes,yes
+12407608,Does ultrasound imaging before puncture facilitate internal jugular vein cannulation?,maybe,yes,no,no,yes,yes,yes,no,yes,no
+18540901,Transient tachypnea of the newborn (TTN): a role for polymorphisms in the beta-adrenergic receptor (ADRB) encoding genes?,yes,yes,maybe,yes,yes,yes,yes,yes,yes,yes
+15841770,Do inhaled steroids differ from cromones in terms of hospital admission rates for asthma in children?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+22972546,Do approved doctors and medical referees in the UK agree when assessing a seafarer's fitness?,no,yes,yes,yes,yes,yes,yes,yes,yes,yes
+9107172,Bridge experience with long-term implantable left ventricular assist devices. Are they an alternative to transplantation?,yes,yes,yes,yes,yes,yes,yes,yes,yes,no
+11149643,Is semi-closed endarterectomy of the superficial femoral artery combined with a short venous bypass in case of insufficient venous material an acceptable alternative for limb-threatening ischemia?,yes,yes,no,yes,no,no,no,no,no,yes
+25304452,Nutritional assessment of gluten-free diet. Is gluten-free diet deficient in some nutrient?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+23587089,School food policy at Dutch primary schools: room for improvement?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+29112560,Is the Distance Worth It?,yes,yes,no,yes,yes,yes,yes,yes,yes,yes
+23072266,Has the use of complementary and alternative medicine therapies by U.S. adults with chronic disease-related functional limitations changed from 2002 to 2007?,yes,yes,no,yes,yes,yes,yes,yes,yes,yes
+24747511,Updating emotional content in working memory: a depression-specific deficit?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+25487603,Analysis of the epidemiological pattern of Shigellosis in Barcelona between 1988 and 2012: Is it an emerging sexually transmitted infection?,yes,yes,no,yes,no,no,no,no,no,no
+23621776,Does a history of unintended pregnancy lessen the likelihood of desire for sterilization reversal?,no,yes,no,yes,no,no,no,yes,no,yes
+24191126,Is CA72-4 a useful biomarker in differential diagnosis between ovarian endometrioma and epithelial ovarian cancer?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+16100194,Are physicians aware of the side effects of angiotensin-converting enzyme inhibitors?,no,yes,yes,yes,yes,yes,yes,yes,yes,yes
+27281318,Can Flexible Instruments Create Adequate Femoral Tunnel Lengths at 90° of Knee Flexion in Anterior Cruciate Ligament Reconstruction?,yes,yes,yes,no,yes,yes,yes,yes,yes,no
+23088164,Does cognitive function predict frequency compressed speech recognition in listeners with normal hearing and normal cognition?,no,yes,yes,yes,yes,yes,yes,yes,yes,no
+15280782,Is unsafe sexual behaviour increasing among HIV-infected individuals?,no,yes,no,yes,yes,yes,yes,yes,yes,yes
+23736032,Multidisciplinary decisions in breast cancer: does the patient receive what the team has recommended?,yes,yes,yes,no,yes,yes,yes,yes,yes,no
+24061619,Location and number of sutures placed for hiatal hernia repair during laparoscopic adjustable gastric banding: does it matter?,no,yes,no,no,no,no,yes,no,yes,no
+15939071,High cumulative insulin exposure: a risk factor of atherosclerosis in type 1 diabetes?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+26686513,Cycloplegic autorefraction in young adults: is it mandatory?,maybe,yes,yes,yes,yes,yes,yes,yes,yes,yes
+17704864,Is laparoscopic adrenalectomy safe and effective for adrenal masses larger than 7 cm?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+22205377,Some aspects of social exclusion: do they influence suicide mortality?,yes,yes,no,yes,yes,yes,yes,yes,yes,yes
+18719011,Do overweight children necessarily make overweight adults?,no,yes,no,no,no,no,no,no,no,no
+17008699,Do patients with localized prostate cancer treatment really want more aggressive treatment?,no,yes,yes,yes,yes,yes,yes,yes,yes,yes
+17894828,Serum angiotensin-converting enzyme and frequency of severe hypoglycaemia in Type 1 diabetes: does a relationship exist?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+18435678,Kell alloimmunization in pregnancy: associated with fetal thrombocytopenia?,no,yes,yes,yes,yes,yes,yes,yes,yes,no
+26298839,Is Acupuncture Efficacious for Treating Phonotraumatic Vocal Pathologies?,yes,yes,yes,yes,no,no,no,no,no,no
+11601252,Is endothelin-1 an aggravating factor in the development of acute pancreatitis?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+23348330,Nasal fractures:  is closed reduction satisfying?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+19836806,Should prostate specific antigen be adjusted for body mass index?,no,yes,no,yes,yes,yes,yes,yes,yes,no
+17329379,Are the GFRUP's recommendations for withholding or withdrawing treatments in critically ill children applicable?,yes,yes,yes,no,yes,yes,yes,no,no,no
+21900017,Does lung ischemia and reperfusion have an impact on coronary flow?,yes,yes,no,yes,no,no,no,no,no,yes
+20577124,Is leptin involved in phagocytic NADPH oxidase overactivity in obesity?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+25614468,Preoperative locoregional staging of gastric cancer: is there a place for magnetic resonance imaging?,no,yes,yes,yes,yes,yes,yes,yes,yes,yes
+22251324,Does performance in selection processes predict performance as a dental student?,no,yes,yes,yes,yes,yes,yes,yes,yes,yes
+12172698,Is withdrawal-induced anxiety in alcoholism based on beta-endorphin deficiency?,yes,yes,yes,yes,no,no,no,yes,yes,yes
+12040336,Cardiogenic shock complicating acute myocardial infarction in elderly patients: does admission to a tertiary center improve survival?,no,yes,yes,yes,yes,yes,yes,yes,yes,yes
+20297950,Proof of concept study: does fenofibrate have a role in sleep apnoea syndrome?,yes,yes,no,yes,yes,yes,yes,yes,yes,yes
+22365295,Totally implantable venous access device placement by interventional radiologists: are prophylactic antibiotics necessary?,no,yes,yes,yes,no,no,no,yes,yes,yes
+25985014,Is ganglionated plexi ablation during Maze IV procedure beneficial for postoperative long-term stable sinus rhythm?,no,yes,no,yes,no,no,no,no,no,yes
+19608436,Chemical shift MRI: is there any contribution to morphologic evaluation of solid breast masses?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+22108230,Is the fibronectin-aggrecan complex present in cervical disk disease?,yes,yes,no,yes,yes,yes,yes,yes,yes,yes
+10966943,Amblyopia: is visual loss permanent?,no,yes,yes,no,yes,yes,yes,yes,yes,yes
+16498158,Is atropine needed with ketamine sedation?,yes,yes,yes,yes,yes,yes,no,no,no,yes
+27581329,Estimation of basal metabolic rate in Chinese: are the current prediction equations applicable?,yes,yes,no,yes,yes,yes,yes,no,yes,yes
+21864397,Factors determining the survival of nasopharyngeal carcinoma with lung metastasis alone: does combined modality treatment benefit?,yes,yes,no,no,no,no,no,no,no,yes
+20101129,Is prophylactic fixation a cost-effective method to prevent a future contralateral fragility hip fracture?,maybe,yes,yes,yes,yes,yes,yes,yes,yes,yes
+7482275,Necrotizing fasciitis: an indication for hyperbaric oxygenation therapy?,no,yes,no,yes,yes,yes,yes,yes,yes,no
+20497146,A model of healing of Los Angeles grades C and D reflux oesophagitis: is there an optimal time of acid suppression for maximal healing?,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes

@@ -1,0 +1,5 @@
+model,method,accuracy,correct,total
+DeBERTa,original,0.41,41,100
+DeBERTa,sen_v4,0.99,99,100
+PubMedBERT,original,0.54,54,100
+PubMedBERT,sen_v4,1.0,100,100

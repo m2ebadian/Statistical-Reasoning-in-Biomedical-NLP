@@ -1,0 +1,5 @@
+model,reference_label,eligible_correct_examples,became_incorrect,opposite_predictions,opposite_prediction_rate,mean_reference_probability_correct,mean_reference_probability_incorrect
+DeBERTa,entailment,56,25,22,0.39285714285714285,0.9791748236332621,0.5550191896950959
+DeBERTa,contradiction,51,37,37,0.7254901960784313,0.9770594648286408,0.30105527868156556
+PubMedBERT,entailment,56,33,33,0.5892857142857143,0.9984141566923687,0.3992488288162609
+PubMedBERT,contradiction,57,33,33,0.5789473684210527,0.9981525435782316,0.43142516781696477

@@ -1,0 +1,15 @@
+model,method,position_consistency
+DeBERTa,automatic_ccsen,0.9594594594594594
+DeBERTa,global_sen,0.8783783783783784
+DeBERTa,oracle_distractor_sen,0.9459459459459459
+DeBERTa,oracle_target_sen,0.9594594594594594
+DeBERTa,original,0.7702702702702703
+DeBERTa,retrieval_only,1.0
+DeBERTa,retrieval_sen,1.0
+PubMedBERT,automatic_ccsen,0.972972972972973
+PubMedBERT,global_sen,0.8648648648648649
+PubMedBERT,oracle_distractor_sen,0.9459459459459459
+PubMedBERT,oracle_target_sen,0.972972972972973
+PubMedBERT,original,0.9459459459459459
+PubMedBERT,retrieval_only,0.9864864864864865
+PubMedBERT,retrieval_sen,0.9864864864864865

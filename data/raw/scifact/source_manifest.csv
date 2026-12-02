@@ -1,0 +1,4 @@
+filename,source,sha256,size_bytes
+corpus.jsonl,https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz,b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62,8307875
+claims_train.jsonl,https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz,f4c8fa82d8bd0653a9cc8d61a6ea48c25eacea64e90af5dbf390ebb1b74372f0,175616
+claims_dev.jsonl,https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz,86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217,65007
