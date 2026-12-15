@@ -1,0 +1,5 @@
+model,reference_label,correct_with_sen_v4,opposite,neutral,still_correct
+DeBERTa,contradiction,51,37,0,14
+DeBERTa,entailment,56,22,3,31
+PubMedBERT,contradiction,57,33,0,24
+PubMedBERT,entailment,56,33,0,23

@@ -1,0 +1,9 @@
+{
+  "rows_new": 2072,
+  "rows_saved": 2072,
+  "rows_matched": 2072,
+  "label_mismatches": 0,
+  "max_probability_difference": 1.1102230246251565e-16,
+  "accuracy_mismatches": 0,
+  "passed": true
+}

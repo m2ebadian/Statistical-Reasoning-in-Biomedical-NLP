@@ -1,0 +1,8 @@
+quantity,count
+eligible pairs,629
+pairs with normalizable statistics,73
+unresolved selections (tie or zero similarity),3
+selected sentence has no normalizable statistic,68
+  of which the selected sentence is a gold rationale,33
+modified by CC-SEN,2
+pairs with normalizable gold rationale,26

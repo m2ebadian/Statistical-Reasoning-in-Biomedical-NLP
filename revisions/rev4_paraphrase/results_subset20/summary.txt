@@ -1,0 +1,28 @@
+Studies compared: 20 (examples per version: 80)
+
+Original: annotation-vocabulary overlap 38/40; mean claim-target cosine 0.414; mean target-minus-distractor margin 0.223; selection {'target': 76, 'distractor': 4}
+Paraphrased: annotation-vocabulary overlap 0/40; mean claim-target cosine 0.331; mean target-minus-distractor margin 0.191; selection {'target': 76, 'unresolved': 4}
+
+Accuracy (%) and false support (%):
+                                  accuracy_orig  false_support_orig  accuracy_para  false_support_para  accuracy_change
+DeBERTa    original                        42.5                27.5           40.0                20.0             -2.5
+           global_sen                      75.0                30.0           61.3                17.5            -13.7
+           oracle_target_sen               86.2                17.5           71.2                12.5            -15.0
+           oracle_distractor_sen           63.7                45.0           50.0                42.5            -13.7
+           automatic_ccsen                 83.8                17.5           66.2                12.5            -17.5
+           retrieval_only                  57.5                20.0           52.5                35.0             -5.0
+           retrieval_sen                   90.0                15.0           80.0                10.0            -10.0
+PubMedBERT original                        82.5                25.0           81.2                32.5             -1.2
+           global_sen                      86.2                 7.5           81.2                25.0             -5.0
+           oracle_target_sen               97.5                 2.5           91.2                17.5             -6.2
+           oracle_distractor_sen           70.0                27.5           73.8                32.5              3.8
+           automatic_ccsen                 93.8                 7.5           90.0                20.0             -3.8
+           retrieval_only                  87.5                10.0           82.5                20.0             -5.0
+           retrieval_sen                   92.5                 5.0           90.0                20.0             -2.5
+
+Gains (percentage points, paired study-level bootstrap, 5,000 resamples):
+                           gain      model  original  original_ci  paraphrased paraphrased_ci  change    change_ci
+placement (target - distractor)    DeBERTa      22.5 [10.0, 36.2]         21.2    [8.8, 35.0]    -1.2 [-10.0, 7.5]
+placement (target - distractor) PubMedBERT      27.5 [10.0, 47.5]         17.5    [6.2, 31.2]   -10.0 [-25.0, 2.5]
+            CC-SEN - global SEN    DeBERTa       8.8 [-2.5, 20.0]          5.0   [-3.8, 15.0]    -3.8 [-12.5, 3.8]
+            CC-SEN - global SEN PubMedBERT       7.5  [0.0, 16.2]          8.8    [2.5, 17.5]     1.2 [-7.5, 10.0]

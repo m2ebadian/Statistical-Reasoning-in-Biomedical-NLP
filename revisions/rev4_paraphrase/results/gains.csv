@@ -1,0 +1,5 @@
+gain,model,original,original_ci,paraphrased,paraphrased_ci,change,change_ci
+placement (target - distractor),DeBERTa,23.0,"[11.5, 35.1]",14.2,"[6.1, 23.6]",-8.8,"[-20.9, 1.4]"
+placement (target - distractor),PubMedBERT,25.0,"[12.8, 38.5]",17.6,"[9.5, 26.4]",-7.4,"[-16.2, 0.7]"
+CC-SEN - global SEN,DeBERTa,6.1,"[0.0, 12.8]",4.1,"[-1.4, 10.1]",-2.0,"[-8.1, 4.1]"
+CC-SEN - global SEN,PubMedBERT,6.8,"[1.4, 13.5]",7.4,"[2.0, 14.2]",0.7,"[-6.1, 8.1]"

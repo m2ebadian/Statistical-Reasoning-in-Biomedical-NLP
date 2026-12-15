@@ -1,0 +1,75 @@
+claim_id,claim
+27050505_entailment,"In patients with hypertension, the estimated odds ratio for CKD associated with the ACE D allele was greater than one."
+27050505_contradiction,"In patients with hypertension, the estimated odds ratio for CKD associated with the ACE D allele was less than one."
+17403428_entailment,"Comparing women who had a previous live birth with women who had no live births and three or more losses, the difference in extreme X-inactivation skewing did not meet the 0.05 statistical threshold."
+17403428_contradiction,"Comparing women who had a previous live birth with women who had no live births and three or more losses, the difference in extreme X-inactivation skewing met the 0.05 statistical threshold."
+25793749_entailment,Being employed was linked to decreased adjusted odds of falling into the tertile with the worst psychological symptoms.
+25793749_contradiction,Being employed was linked to increased adjusted odds of falling into the tertile with the worst psychological symptoms.
+22236315_entailment,"Among Medicaid patients with breast cancer, every additional 100 miles of driving distance was linked to increased estimated odds of diagnosis at a later stage."
+22236315_contradiction,"Among Medicaid patients with breast cancer, every additional 100 miles of driving distance was linked to decreased estimated odds of diagnosis at a later stage."
+17916877_entailment,The difference in akathisia rates between BIG and SIG met the 0.05 statistical threshold.
+17916877_contradiction,The difference in akathisia rates between BIG and SIG did not meet the 0.05 statistical threshold.
+17076590_entailment,"In the intervention group, the drop in the share of NSAID prescriptions made up of COX-2 NSAIDs met the 0.05 statistical threshold."
+17076590_contradiction,"In the intervention group, the drop in the share of NSAID prescriptions made up of COX-2 NSAIDs did not meet the 0.05 statistical threshold."
+17940352_entailment,"In patients who received adjuvant M-VEC, the prognostic value of HER2 immunoreactivity for PFS in univariate analysis met the 0.05 statistical threshold."
+17940352_contradiction,"In patients who received adjuvant M-VEC, the prognostic value of HER2 immunoreactivity for PFS in univariate analysis did not meet the 0.05 statistical threshold."
+22237146_entailment,The difference in overall survival according to serum EGFR mutation status did not meet the 0.05 statistical threshold.
+22237146_contradiction,The difference in overall survival according to serum EGFR mutation status met the 0.05 statistical threshold.
+9920954_entailment,"Once the analysis adjusted for factors including aspirin and beta-blocker use, the reported survival benefit of top-ranked hospitals did not meet the 0.05 statistical threshold."
+9920954_contradiction,"Once the analysis adjusted for factors including aspirin and beta-blocker use, the reported survival benefit of top-ranked hospitals met the 0.05 statistical threshold."
+11759976_entailment,The gap in five-year survival rates between the SLL and NSLL groups met the 0.05 statistical threshold.
+11759976_contradiction,The gap in five-year survival rates between the SLL and NSLL groups did not meet the 0.05 statistical threshold.
+16428354_entailment,"According to regional birth data, rural infants had increased estimated odds of stillbirth."
+16428354_contradiction,"According to regional birth data, rural infants had decreased estimated odds of stillbirth."
+27991408_entailment,The difference in disease duration between patients with DM and those with PM met the 0.05 statistical threshold.
+27991408_contradiction,The difference in disease duration between patients with DM and those with PM did not meet the 0.05 statistical threshold.
+21431987_entailment,The gap in hepatic staging sensitivity between MDCT/RM and PET/CT met the 0.05 statistical threshold.
+21431987_contradiction,The gap in hepatic staging sensitivity between MDCT/RM and PET/CT did not meet the 0.05 statistical threshold.
+24866606_entailment,"Between programs with an EUS fellowship and programs without one, the difference in reported scan numbers met the 0.05 statistical threshold."
+24866606_contradiction,"Between programs with an EUS fellowship and programs without one, the difference in reported scan numbers did not meet the 0.05 statistical threshold."
+11380492_entailment,"Between the remission and failure groups, the difference in serum cortisol levels two weeks after surgery met the 0.05 statistical threshold."
+11380492_contradiction,"Between the remission and failure groups, the difference in serum cortisol levels two weeks after surgery did not meet the 0.05 statistical threshold."
+24434052_entailment,The drop in the proportion of melanomas measuring 2-4 mm met the 0.05 statistical threshold.
+24434052_contradiction,The drop in the proportion of melanomas measuring 2-4 mm did not meet the 0.05 statistical threshold.
+18472368_entailment,"Within the low-risk group, the difference in ten-year FFBF rates when patients were split at the 33% NTDR cutoff met the 0.05 statistical threshold."
+18472368_contradiction,"Within the low-risk group, the difference in ten-year FFBF rates when patients were split at the 33% NTDR cutoff did not meet the 0.05 statistical threshold."
+27592038_entailment,"After treatment, TFI scores showed a decrease that met the 0.05 statistical threshold."
+27592038_contradiction,"After treatment, TFI scores did not show a decrease that met the 0.05 statistical threshold."
+24235894_entailment,"According to the report, the burst index was statistically greater on the second night than on the first night."
+24235894_contradiction,"According to the report, the burst index was not statistically greater on the second night than on the first night."
+25940336_entailment,"As the number of clinical honors increased, OITE scores tended to increase."
+25940336_contradiction,"As the number of clinical honors increased, OITE scores tended to decrease."
+19155657_entailment,"As the number of MetS criteria increased, left atrial diameter tended to increase."
+19155657_contradiction,"As the number of MetS criteria increased, left atrial diameter tended to decrease."
+25034219_entailment,"As mothers' BMI increased, their daughters' BMI tended to increase."
+25034219_contradiction,"As mothers' BMI increased, their daughters' BMI tended to decrease."
+23389866_entailment,The gap in median OS between arm A and arm B did not meet the 0.05 statistical threshold.
+23389866_contradiction,The gap in median OS between arm A and arm B met the 0.05 statistical threshold.
+21850494_entailment,The association between dialysis use and survival did not meet the 0.05 statistical threshold.
+21850494_contradiction,The association between dialysis use and survival met the 0.05 statistical threshold.
+16971978_entailment,DM was linked to increased adjusted odds of bifurcation lesions.
+16971978_contradiction,DM was linked to decreased adjusted odds of bifurcation lesions.
+22440363_entailment,"Within the MV replacement group, the change in LVEF did not meet the 0.05 statistical threshold."
+22440363_contradiction,"Within the MV replacement group, the change in LVEF met the 0.05 statistical threshold."
+18570208_entailment,The relationship between the extent of macrosomia and fetal size discrepancy at NT screening met the 0.05 statistical threshold.
+18570208_contradiction,The relationship between the extent of macrosomia and fetal size discrepancy at NT screening did not meet the 0.05 statistical threshold.
+21848798_entailment,The difference between Golytely and MiraLAX in the rate of BBPS scores of 7 or more met the 0.05 statistical threshold.
+21848798_contradiction,The difference between Golytely and MiraLAX in the rate of BBPS scores of 7 or more did not meet the 0.05 statistical threshold.
+20064872_entailment,"In univariable analysis, female sex was linked to increased estimated odds of late GCA."
+20064872_contradiction,"In univariable analysis, female sex was linked to decreased estimated odds of late GCA."
+17259061_entailment,"As parental restriction of R-rated movie viewing increased, smoking susceptibility tended to decrease."
+17259061_contradiction,"As parental restriction of R-rated movie viewing increased, smoking susceptibility tended to increase."
+15787677_entailment,"In the at-risk group, as maximum hyperaemia increased, absolute maximal oxygen uptake tended to increase."
+15787677_contradiction,"In the at-risk group, as maximum hyperaemia increased, absolute maximal oxygen uptake tended to decrease."
+15708048_entailment,The difference in biochemical failure rates between the study group and the control group met the 0.05 statistical threshold.
+15708048_contradiction,The difference in biochemical failure rates between the study group and the control group did not meet the 0.05 statistical threshold.
+24751724_entailment,"For decedents born in the UK, the reported trend over time in place of death met the 0.05 statistical threshold."
+24751724_contradiction,"For decedents born in the UK, the reported trend over time in place of death did not meet the 0.05 statistical threshold."
+11943048_entailment,"Compared with nonhospice residents, hospice residents had increased adjusted odds of receiving regular treatment for daily pain."
+11943048_contradiction,"Compared with nonhospice residents, hospice residents had decreased adjusted odds of receiving regular treatment for daily pain."
+22768311_entailment,"In women, after additional adjustment for BMI, diabetes and hypercholesterolemia, HCMV seropositivity was linked to increased estimated odds of hypertension."
+22768311_contradiction,"In women, after additional adjustment for BMI, diabetes and hypercholesterolemia, HCMV seropositivity was linked to decreased estimated odds of hypertension."
+15053041_entailment,The coefficient reported for the relationship between deltaCi and deltaHR was above zero.
+15053041_contradiction,The coefficient reported for the relationship between deltaCi and deltaHR was below zero.
+19299238_entailment,The association between symptoms and DEXA-BMD results met the 0.05 statistical threshold.
+19299238_contradiction,The association between symptoms and DEXA-BMD results did not meet the 0.05 statistical threshold.

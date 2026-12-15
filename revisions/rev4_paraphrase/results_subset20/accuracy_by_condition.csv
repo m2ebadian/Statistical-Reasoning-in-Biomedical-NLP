@@ -1,0 +1,15 @@
+,,accuracy_orig,false_support_orig,accuracy_para,false_support_para,accuracy_change
+DeBERTa,original,42.5,27.5,40.0,20.0,-2.5
+DeBERTa,global_sen,75.0,30.0,61.3,17.5,-13.7
+DeBERTa,oracle_target_sen,86.2,17.5,71.2,12.5,-15.0
+DeBERTa,oracle_distractor_sen,63.7,45.0,50.0,42.5,-13.7
+DeBERTa,automatic_ccsen,83.8,17.5,66.2,12.5,-17.5
+DeBERTa,retrieval_only,57.5,20.0,52.5,35.0,-5.0
+DeBERTa,retrieval_sen,90.0,15.0,80.0,10.0,-10.0
+PubMedBERT,original,82.5,25.0,81.2,32.5,-1.2
+PubMedBERT,global_sen,86.2,7.5,81.2,25.0,-5.0
+PubMedBERT,oracle_target_sen,97.5,2.5,91.2,17.5,-6.2
+PubMedBERT,oracle_distractor_sen,70.0,27.5,73.8,32.5,3.8
+PubMedBERT,automatic_ccsen,93.8,7.5,90.0,20.0,-3.8
+PubMedBERT,retrieval_only,87.5,10.0,82.5,20.0,-5.0
+PubMedBERT,retrieval_sen,92.5,5.0,90.0,20.0,-2.5

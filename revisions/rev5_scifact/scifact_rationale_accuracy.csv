@@ -1,0 +1,13 @@
+model,method,mean,size
+DeBERTa,automatic_ccsen,0.2692307692307692,26
+DeBERTa,global_sen,0.2692307692307692,26
+DeBERTa,oracle_rationale_sen,0.2692307692307692,26
+DeBERTa,original,0.23076923076923078,26
+DeBERTa,retrieval_only,0.4230769230769231,26
+DeBERTa,retrieval_sen,0.4230769230769231,26
+PubMedBERT,automatic_ccsen,0.7692307692307693,26
+PubMedBERT,global_sen,0.7692307692307693,26
+PubMedBERT,oracle_rationale_sen,0.7692307692307693,26
+PubMedBERT,original,0.7692307692307693,26
+PubMedBERT,retrieval_only,0.7692307692307693,26
+PubMedBERT,retrieval_sen,0.7692307692307693,26

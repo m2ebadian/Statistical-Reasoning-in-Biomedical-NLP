@@ -50,6 +50,7 @@ The main components include:
 | `src/` | Reusable Python modules and integrated triage agent |
 | `results/` | Experimental tables, figures, predictions, and trained classifiers |
 | `scripts/` | Dataset acquisition utilities |
+| `revisions/` | Analyses added during revision of the paper |
 | `tests/` | Unit tests for core functionality |
 
 Additional documentation is provided within the individual directories.
@@ -78,7 +79,26 @@ relative file paths.
 
 Notebooks 08, 11, and 12 contain the primary experiments and validation
 results reported in the manuscript. Notebook 13 demonstrates the
-integrated biomedical triage agent.
+integrated biomedical triage agent. Analyses added during revision are in
+`revisions/` (see `revisions/README.md`).
+
+### Where each reported result comes from
+
+| Result in the paper | Source |
+|---|---|
+| Controlled benchmark accuracy, false support, paired CIs, selector counts (Table 1, Sec. 4.2) | Notebook 12; `results/tables/ccsen_*.csv` |
+| Selective prediction (Sec. 4.2, App. C, Figure 2) | Notebook 12; `results/tables/ccsen_risk_bootstrap.csv`, `results/figures/ccsen_risk_coverage_combined.pdf` |
+| Human validation of the benchmark | Notebook 11; `results/tables/ccsen_human_validation_summary.csv` |
+| Annotation dependence (Table 2, Sec. 4.3, SEN V2 in App. A) | Notebook 08; `results/tables/annotation_dependence_*.csv` |
+| SciFact external evaluation (Sec. 4.4) | Notebook 12; `results/tables/ccsen_scifact_*.csv`; `revisions/rev5_scifact/` |
+| Agreement groups, paraphrased claims, lexical overlap, reversal transitions | `revisions/` |
+| Model checkpoints and revisions (App. B) | `results/tables/nli_model_revisions.csv` |
+
+The evaluation studies were sampled from the held-out split
+(`data/splits/claim_test_sample.csv`: 60 sampled, 59 retained). Because an
+earlier SEN version had been evaluated on them, the paper treats them as a
+reused evaluation set rather than an untouched test set (see the paper's
+Appendix A).
 
 ## Testing
 
@@ -87,6 +107,13 @@ Run the unit tests from the repository root:
 ```bash
 python -m unittest discover -s tests
 ```
+
+## Data Licenses
+
+PubMedQA is distributed under the MIT License and SciFact under CC BY-NC 2.0.
+Files in this repository derived from these datasets (study passages, claims,
+and predictions) remain subject to the original dataset licenses and are
+shared for non-commercial research use.
 
 ## Research Team
 
